@@ -63,7 +63,7 @@
   .clear-price .clear-price-note{font-size:11px;line-height:1.35}
   .clear-payment{margin:12px 0;font-size:12px;line-height:1.4}
   .clear-button{min-height:46px;padding:8px 7px;font-size:12px;border-radius:8px}
-  .mobile-order .mobile-order-actions{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+  .mobile-order .mobile-order-actions{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
   .mobile-order-actions .clear-button{min-height:44px;padding-inline:2px;font-size:11px}
   .clear-button-arrow{display:none}
   .clear-listen{margin-top:14px;font-size:12px}
@@ -95,3 +95,7 @@
   .clear-person .clear-photo{height:360px}
 }
 @media(prefers-reduced-motion:reduce){.clear-button{transition:none}}
+
+.clear-actions > .clear-button--primary{grid-column:1/-1}
+.clear-copy .clear-offer{margin-bottom:16px}
+.clear-offer .clear-timing{margin-bottom:0}
